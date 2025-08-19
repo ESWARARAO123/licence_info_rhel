@@ -1,0 +1,12 @@
+/venv/
+/venv/*
+/venv/bin/*
+/venv/bin/python
+/venv/bin/python3
+/venv/bin/python3.10
+/venv/bin/python3.10/
+/venv/bin/python3.10/activate
+/venv/bin/python3.10/activate.bat
+/venv/bin/python3.10/activate.ps1
+/venv/bin/python3.10/activate.sh
+/logs/
